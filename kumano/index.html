@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#1d5145">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="熊野行记">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>熊野古道5天4晚自由行攻略——正式执行版 V1.0</title>
+  <link rel="icon" href="./favicon.svg">
+  <link rel="apple-touch-icon" href="./icon-180.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./icons.js"></script>
+  <script defer src="./plan.js"></script>
+  <script defer src="./data.js"></script>
+  <script defer src="./app.js"></script>
+  <script defer src="./offline.js"></script>
+</head>
+<body>
+<div class="screen">
+  <header><div class="wrap head">
+    <button class="brand" data-go="0"><img src="./favicon.svg" alt="">熊野行记</button>
+    <nav aria-label="攻略栏目"></nav>
+    <div class="tools">
+      <button class="outline" aria-label="打印清单" data-action="print"><i data-icon="Printer"></i><span>打印清单</span></button>
+      <button class="primary" id="quick" data-action="quick">途中速览</button>
+    </div>
+  </div></header>
+  <main class="wrap">
+    <div class="utility">
+      <a href="../category.html?category=travel" id="home">Xu Notes · 返回旅游</a>
+      <button id="offline" data-action="offline"><i data-icon="Download"></i><span>离线准备</span></button>
+    </div>
+    <div id="storage-alert" role="alert" hidden>当前浏览器无法保存记录。关闭页面后，未保存的修改会丢失。</div>
+    <section id="daily">
+      <div class="hero">
+        <div class="version"><i></i>正式执行版 V1.0</div>
+        <h1>熊野古道<span>中边路</span></h1>
+        <div class="sub">5天4晚自由行攻略</div>
+        <div class="meta"><span><i data-icon="CalendarDays"></i>2026.12.18 – 12.22</span><i></i><span><i data-icon="UserRound"></i>单人轻装</span></div>
+      </div>
+      <div class="dates" aria-label="行程日期"></div>
+      <div id="current"></div>
+    </section>
+    <section id="reference" hidden>
+      <div class="pagehead"><h1></h1><p></p></div>
+      <div class="cards" id="transport" hidden>
+<section class="card info"><h2><i data-icon="Ticket"></i>JR 周游券与指定席</h2>
+<h3>关西广域铁路周游券 <span class="tag s0">已确认</span></h3>
+<p>12 月 18–22 日，连续 5 天，成人 1 人。已购，待领取。覆盖关空快速与黑潮普通车指定席，山区巴士另付费。</p>
+<p>关西机场站绿色窗口或支持护照的售票机取票。带护照、实体支付卡、预约凭证与 4 位识别码。用周游券进出站，取回票，别重复刷 IC 卡。日根野站内换乘。</p>
+<h3>12/18 黑潮 13 号 <span class="tag s0">已确认</span></h3><p>日根野 13:57 → 纪伊田边 15:35。已预约，车厢座号按正式票面。提前预留 20–30 分钟换乘。赶不上先改签，可查 14:57、15:57。</p>
+<h3>12/22 黑潮 22 号 <span class="tag s1" id="jr-status">待核实</span></h3><p>纪伊胜浦 11:49 → 日根野 15:08。选座页为 3 号车 11D。以预约结果或取出的正式车票为准。</p><label><input type="checkbox" id="verify-return">已核实返程黑潮 22 号预约成功</label>
+<div class="actions"><a data-out="pass">周游券规则</a><a data-out="book">JR 预约</a><a data-out="jr">运行情况</a></div>
+</section>
+
+<section class="card info"><h2><i data-icon="BedDouble"></i>四晚住宿</h2><div id="hotels"></div></section>
+
+<section class="card info"><h2><i data-icon="BusFront"></i>山区巴士</h2><p>先核对方向和停靠站。现金上车取整理券，下车前按铃，按屏幕券号准备准确金额。备硬币和千元纸币。感应支付上下车用同一设备。</p><p>龙神及熊野御坊南海部分路线可感应银行卡，勿只带 ICOCA。明光、奈良交通可查交通 IC 标志。支付方式、临时停运及冬季班次以站牌为准。</p>
+<div id="schedules"></div><div class="actions"><a data-out="bus">巴士总览</a><a data-out="pay">乘车图解</a></div></section>
+
+<section class="card info"><h2><i data-icon="Ship"></i>接驳与航班</h2><h3>关西机场 T2</h3><p>12/18 9C6575 上海 08:05 至关西 11:20。12/22 9C6582 关西 19:30 至上海 21:20。均为当地时间。T2 与 Aeroplaza 乘免费巴士，含步行候车留 20–30 分钟。</p><h3>川汤松屋</h3><p>19 日入住时问次日 08:00 送迎至发心门王子是否有位。未确认按 08:07 路线巴士。</p><h3>胜浦港与浦岛酒店</h3><p>下午接驳船参考 15:10–18:40，间隔约 15 分钟。返程上午末船参考 10:15。遇海况不佳先查替代巴士和上车位置，避免耽误返程。</p><div class="actions"><a data-out="airport">机场接驳</a><a data-out="matsu">松屋送迎</a><a data-out="boat">浦岛船班</a></div></section>
+
+<section class="card info"><h2><i data-icon="TrainFront"></i>现场沟通</h2><h3>请帮我改下一班指定席</h3><p>予約した列車に間に合わないかもしれません。次の列車に変更できますか？</p><h3>请问这班车到这个站吗？</h3><p>このバスはこの停留所に停まりますか？</p><h3>我去川汤松屋，要在川汤温泉下车。</h3><p>川湯まつやに行きます。川湯温泉で降りたいです。</p></section>
+
+</div>
+      <div class="cards" id="packing" hidden></div>
+      <div class="cards" id="safety" hidden>
+<section class="card info"><h2><i data-icon="LifeBuoy"></i>紧急求助</h2><div data-emergency></div><p>先确保所在位置安全。告知最近路标编号、路线、上一个地点、人数、伤情与回拨号码。游客热线可协助沟通，紧急情况直接拨打 119 或 110。</p><p>受伤无法移动　けがをして動けません。<br/>迷路了，请救援　道に迷いました。救助をお願いします。</p><a data-out="help">日本国家旅游局游客热线</a></section>
+
+<section class="card info"><h2><i data-icon="Smartphone"></i>手机没电、损坏或丢失</h2><p>行前打印每日表，分开放护照复印件、订单、酒店电话和现金。离线保存古道图、车票和关键站点，带充电宝与线缆。</p><p>没有信号时保留电量，按纸图与编号确认位置。无法定位就停止深入，在安全处向同行者、车站或店家求助。手机损坏时请人代拨，使用实体票和现金。丢失后报警，挂失手机卡并远程锁定。</p><p>手机坏了，请帮我打电话。<br/>携帯が壊れました。電話を貸していただけますか？</p></section>
+
+<section class="card info"><h2><i data-icon="CloudRain"></i>雨天与体力不足</h2><p>18 日取消海滩，先采购。19 日持续降雨或结冰时取消长线，核查直达川汤的巴士。20 日改为本宫短线或留在酒店。21 日跳过杉林石阶，安全时坐到瀑布前。22 日如遇强风先核查 JR，再改早班。</p><p>预警、雷电、溪水上涨或封路时停止户外路线，去安全室内。不要在孤树下避雷或靠近河滩。调整行程时选择相应天气，班次须另行确认。</p><div class="actions"><a data-out="weather">气象厅</a><a data-out="alert">天气警报</a></div></section>
+
+<section class="card info"><h2><i data-icon="Mountain"></i>独行与撤出</h2><p>向家人报备出发、高原村、午餐点、下山和到店时间。约好失联多久后联系酒店和报警，写下紧急联系人。山区入夜早，留足下撤时间，不靠头灯延长游程。</p><p>高原村无常规直达车，必要时请当地人叫车。牛马童子口可提前撤出，近露末班参考 17:58。勿为赶车跑下坡。迷路时停止移动，能确认安全才原路折回。</p><div class="actions"><a data-out="map">下载古道图</a><a data-out="road">官方安全指南</a></div></section>
+
+<section class="card info"><h2><i data-icon="ShieldCheck"></i>突发危险</h2><p>滑倒受伤、出现胸痛、明显呼吸困难或持续头晕时停止行进，保暖并及时求救。遇野生动物保持距离，不追赶、不投喂，缓慢后退。</p><p>地震时先保护头部，远离落石、墙体和玻璃。海边感到强烈或长时间摇晃，迅速步行向高处或指定避难点撤离，警报解除前不返回。</p></section>
+</div>
+    </section>
+    <noscript>请启用 JavaScript 以使用互动攻略。</noscript>
+    <footer><span>熊野古道 · 正式执行版 V1.0　依据行程增补版 V1.1 整理</span><span id="save-state">记录仅存本机</span></footer>
+  </main>
+  <dialog id="modal" aria-labelledby="pop-title"><div class="pop"><div class="row">
+    <h2 id="pop-title"></h2><button class="icon" aria-label="关闭" data-action="close"><i data-icon="X"></i></button>
+  </div><div id="pop-body"></div></div></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+</div>
+<div class="paper"></div>
+<template id="edit-form">
+  <p id="edit-date"></p>
+  <h3>天气</h3><div class="seg" id="weather-options"></div>
+  <h3>体力</h3><div class="seg" id="power-options"></div>
+  <h3>实际到达时间 <small>选填</small></h3>
+  <div class="fields"><select aria-label="所在地点" id="place"></select><input id="arrival" aria-label="实际到达时间" type="time"></div>
+  <small id="time-tip"></small>
+  <label class="altcheck"><input type="checkbox" id="choice"><span></span></label>
+  <div class="summary" id="preview" aria-live="polite"></div>
+  <p role="alert" id="edit-error"></p>
+  <div class="row buttons"><button data-action="reset-draft"><i data-icon="RotateCcw"></i>恢复默认</button><button class="primary" data-action="apply">应用调整</button></div>
+</template>
+</body></html>

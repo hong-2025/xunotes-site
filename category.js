@@ -65,6 +65,29 @@
       return;
     }
 
+    if (category === "travel" && XuNotesTravel.all().length) {
+      XuNotesTravel.all().forEach((guide) => {
+        const card = document.createElement("article");
+        card.className = "article-card knowledge-card";
+        card.id = guide.id;
+
+        const title = document.createElement("h2");
+        const link = document.createElement("a");
+        link.href = guide.href;
+        link.textContent = guide.title;
+        title.append(link);
+
+        const action = document.createElement("a");
+        action.className = "card-action";
+        action.href = guide.href;
+        action.textContent = XuNotes.translate("techNote.viewDetails");
+
+        card.append(title, action);
+        list.append(card);
+      });
+      return;
+    }
+
     if (category === "summary") {
       XuNotesSummaries.all().forEach((summary) => {
         const card = document.createElement("article");

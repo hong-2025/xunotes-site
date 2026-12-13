@@ -15,6 +15,7 @@
 - `tech-note.html`：技术知识点三级页模板。
 - `tech-note.js`：技术知识点三级页渲染逻辑。
 - `tech-notes.js`：技术知识点数据。
+- `travel.js` 存放中文旅游列表，英文页保持原有内容。
 - `summaries.js`：摘要栏目数据。
 - `recipes.html`：美食下的菜谱三级页。
 - `recipes-page.js`：菜谱列表页渲染逻辑。
@@ -31,6 +32,15 @@
 - `.gitignore`：忽略本地依赖和临时目录。
 - `README.md`：项目说明。
 - `AGENTS.md`：Codex 后续维护规则。
+
+## kumano 目录
+
+- `index.html` 和 `styles.css` 提供独立中文攻略与打印样式。通过旅游二级页进入，不依赖外部站点嵌入。
+- `plan.js` 保存五天行程、住宿、清单和调整规则。`data.js` 保存地点示意、气象坐标和外部链接。`app.js` 负责交互、天气、速览、打印和本机记录。
+- `icons.js`、`favicon.svg`、`icon-*.png` 和 `kumano.webp` 为本地视觉资源。
+- `manifest.webmanifest` 定义主屏幕入口。`offline.js` 负责检查离线准备、修复和应用更新。每次更新缓存文件，需在 `sw.js` 中递增 `VERSION`，增删资源时同步维护 `FILES`。新版本缓存完整后才能替换旧版。
+- 离线范围限于 `kumano/` 内列出的核心文件。首页、旅游列表、外部 PDF 和在线地图不在其中。天气优先使用网络更新，离线时显示已保存数据或原参考预报。
+- 行程调整、备注、勾选与天气保存在浏览器本地，原 Sites 独立保留。请勿将个人预约凭证、密码等写入静态文件。公开发布前需确认是否保留具体住宿与车次座位信息。
 
 ## docs 目录
 
